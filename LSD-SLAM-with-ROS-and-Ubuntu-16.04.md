@@ -19,3 +19,9 @@
     catkin_make
 
 ## Usage
+1. Run a cv_camera node  
+
+    rosrun cv_camera cv_camera_node /cv_camera/image_raw:=/camera/image_raw  
+2. Run the LSD_SLAM node  
+
+    rosrun lsd_slam_core live_slam /image:=/camera/image_raw _calib:=calibration_params
