@@ -19,9 +19,9 @@
     catkin_make
 
 ## Usage
-1. Run a cv_camera node  
+1. **Run a cv_camera node. You will need to clone and build the cv_camera ROS package to use this.**  
 
     rosrun cv_camera cv_camera_node /cv_camera/image_raw:=/camera/image_raw  
-2. Run the LSD_SLAM node  
+2. **Run the LSD_SLAM node. There is a calibration param file to test with, in the repo. Please make your own to get better results :)** 
 
-    rosrun lsd_slam_core live_slam /image:=/camera/image_raw _calib:=calibration_params
+    rosrun lsd_slam_core live_slam /image:=/camera/image_raw _calib:=src/lsd_slam/calibration_params
