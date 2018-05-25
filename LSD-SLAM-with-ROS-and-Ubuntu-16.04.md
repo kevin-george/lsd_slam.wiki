@@ -6,7 +6,7 @@
     sudo ln -s /usr/lib/x86_64-linux-gnu/libQGLViewer-qt4.so /usr/lib/x86_64-linux-gnu/libQGLViewer.so  
     
     mkdir -p ros_workspace/src
-    cd ros_workspace
+    cd ros_workspace/src
     git clone https://github.com/kevin-george/lsd_slam.git src/lsd_slam  
     catkin_make
 
