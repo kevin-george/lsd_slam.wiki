@@ -8,6 +8,7 @@
     mkdir -p ros_workspace/src
     cd ros_workspace/src
     git clone https://github.com/kevin-george/lsd_slam.git src/lsd_slam  
+    cd ..
     catkin_make
 
 ## Usage
